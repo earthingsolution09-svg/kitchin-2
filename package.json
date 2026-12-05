@@ -1,0 +1,24 @@
+{
+  "name": "ai-kitchen-designer",
+  "version": "1.0.0",
+  "description": "AI Kitchen Design & Material Planner for modular kitchen businesses (Gemini image generation)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js",
+    "test-ai": "node scripts/test-ai.js",
+    "test:ui": "node test/ui.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.0"
+  }
+}
